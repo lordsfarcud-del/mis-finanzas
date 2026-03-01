@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis Finanzas Pro</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="manifest" href="manifest.json">
+
+</head>
+<body>
+    <div class="container">
+        <h1>Mis Finanzas</h1>
+        
+        <div class="balance">
+            <small>Saldo Actual</small>
+            <h2 id="total">$0.00</h2>
+        </div>
+
+        <div class="canvas-container">
+            <canvas id="graficoGastos"></canvas>
+        </div>
+        
+        <div class="form">
+            <input type="text" id="concepto" placeholder="Ej: Comida Tacos, Sueldo...">
+            <input type="number" id="monto" placeholder="Monto (ej. 50)">
+            
+            <div class="btn-group">
+                <button onclick="agregarMovimiento('ingreso')" class="btn-ingreso">+ Ingreso</button>
+                <button onclick="agregarMovimiento('gasto')" class="btn-gasto">- Gasto</button>
+            </div>
+        </div>
+
+        <ul id="lista-gastos"></ul>
+
+        <button onclick="cerrarMes()" class="btn-reset">📊 Finalizar Mes y Resetear</button>
+        
+        <div id="resumen-historico"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

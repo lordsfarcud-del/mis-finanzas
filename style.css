@@ -1,0 +1,30 @@
+body { 
+    font-family: 'Segoe UI', sans-serif; 
+    background: #121212; 
+    color: white; 
+    margin: 0; 
+    padding: 20px; 
+}
+.container { max-width: 500px; margin: auto; }
+.balance { text-align: center; background: #1e1e1e; padding: 20px; border-radius: 15px; margin-bottom: 20px; }
+#total { font-size: 2.5em; margin: 5px 0; color: #00adb5; }
+.canvas-container { margin-bottom: 30px; }
+input { 
+    width: 100%; padding: 12px; margin: 8px 0; border-radius: 8px; 
+    border: 1px solid #333; background: #222; color: white; box-sizing: border-box;
+}
+.btn-group { display: flex; gap: 10px; margin-top: 10px; }
+button { 
+    flex: 1; padding: 15px; border: none; border-radius: 8px; 
+    color: white; font-weight: bold; cursor: pointer; 
+}
+.btn-ingreso { background: #2ecc71; }
+.btn-gasto { background: #e74c3c; }
+.btn-reset { width: 100%; background: #555; margin-top: 30px; }
+ul { list-style: none; padding: 0; margin-top: 20px; }
+li { 
+    background: #1e1e1e; margin-bottom: 8px; padding: 12px; 
+    border-radius: 8px; display: flex; justify-content: space-between; align-items: center;
+}
+.delete-btn { background: transparent; color: #555; width: auto; padding: 5px; }
+#resumen-historico { margin-top: 30px; color: #888; border-top: 1px solid #333; padding-top: 20px; }
